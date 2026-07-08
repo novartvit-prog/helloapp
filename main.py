@@ -11,5 +11,7 @@ def greetBlack():
     print("hello black")
 
 if __name__ == "__main__":
-    # Вызываем функцию при старте приложения
+    # Вызываем все функции при старте приложения
     say_hello()
+    greetWhite()
+    greetBlack()
